@@ -167,6 +167,11 @@ img[height] { height: auto; } /* width/height attrs reserve space but never dist
 	background: rgba(0, 0, 0, .72); color: #fff; font-size: 13px; border-radius: 3px;
 }
 .datasw-cap { margin: 10px 0 25px; color: #666; font-size: 14px; }
+.datasw-video video {
+	display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+	border: 1px solid #ddd; border-radius: 4px; background: #0e1117;
+	box-shadow: 0 4px 14px rgba(0, 0, 0, .15);
+}
 
 /* Lightbox */
 .lb-open { overflow: hidden; }
