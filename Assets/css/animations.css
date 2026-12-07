@@ -236,6 +236,14 @@ img[height] { height: auto; } /* width/height attrs reserve space but never dist
 	0%   { box-shadow: 0 0 0 0 rgba(244, 185, 5, .55); }
 	70%, 100% { box-shadow: 0 0 0 22px rgba(244, 185, 5, 0); }
 }
+/* SLB's own AMR video: same box as the YouTube one above it */
+.amr-local {
+	position: relative; max-width: 900px; margin: 34px auto 0;
+	aspect-ratio: 16 / 9; background: #000;
+	border-radius: 4px; overflow: hidden;
+	box-shadow: 0 8px 28px rgba(0, 0, 0, .55);
+}
+.amr-local video { position: absolute; inset: 0; width: 100%; height: 100%; display: block; object-fit: cover; }
 .amr-video-cap { margin: 12px 0 0; color: #888; font-size: 13px; }
 .amr-video-cap a { color: #aaa; text-decoration: underline; }
 .amr-video-cap a:hover { color: #fff; }
